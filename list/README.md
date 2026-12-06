@@ -370,6 +370,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Emacs](https://www.gnu.org/software/emacs/) |
 | [Neovim](https://neovim.io/)                 |
 | [Fleet](https://www.jetbrains.com/fleet/)    |
+| [iLoveDevTool](https://www.ilovedevtool.com/en-US) |
 
 [⬆ back to top](#table-of-contents)
 
