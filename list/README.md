@@ -561,6 +561,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Neumorphism](https://neumorphism.io/)                                                | A free online tool for designing attractive UI with colors, gradients and shadows..                                                                                                   |
 | [Scrollbar.app](https://scrollbar.app/)                                               | A simple online tool for creating custom scrollbars for the web.                                                                                                                      |
 | [Code Magic](https://code-magic.favour.dev/)                                          | A free tool to make CSS easier by generating Tailwind and CSS code for effects, gradients and inputs                                                                                  |
+| [WarpImage Liquid Glass Generator](https://warpimage.com/dev/liquid-glass-generator) | Free browser-based CSS + SVG feDisplacementMap liquid glass refraction generator with live code copy. |
 
 [⬆ back to top](#table-of-contents)
 
