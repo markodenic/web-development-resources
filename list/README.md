@@ -66,7 +66,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Stormkit](https://stormkit.io)                                | **Stormkit** can easily manage your frontend infrastructure. It integrates perfectly with your git flow. It helps you build, deploy and scale your web apps seamlessly.                                                                    |
 | [DigitalOcean](https://www.digitalocean.com/)                  | **DigitalOcean** has the cloud computing services you need, with predictable pricing, robust documentation, and scalability to support your growth at any stage. It is simpler cloud for happier devs to have better results.              |
 | [InfinityFree](https://infinityfree.com/)                      | **InfinityFree** is fully featured, completely free website hosting with PHP, MySQL and no ads on site.                                                                                                                                    |
-| [Cloudflare Pages](https://pages.cloudflare.com/)              | **Cloudflare Pages** is a JAMstack platform for frontend developers to collaborate and deploy websites. It offers free unlimited bandwidth.                                                                                                |
+| [Cloudflare Pages](https://www.cloudflare.com/products/pages/) | **Cloudflare Pages** is a JAMstack platform for frontend developers to collaborate and deploy websites. It offers free unlimited bandwidth.                                                                                                |
 | [Sevalla](https://sevalla.com/static-site-hosting/)            | **Sevalla** is a PaaS platform for your applications, databases and static sites. It allows you to create up to 100 free static sites including 600 free build minutes and 100GB bandwidth/mo.                                             |
 | [Supabase](https://supabase.com)                               | **Supabase** is an open-source Firebase alternative. Start your project with a Postgres Database, Authentication, instant APIs, Realtime subscriptions and Storage.                                                                        |
 | [Railway](https://railway.com/)                                | **Railway** is an infrastructure platform where you can provision infrastructure, develop with that infrastructure locally, and then deploy to the cloud.                                                                                  |
@@ -85,7 +85,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [freeCodeCamp](https://www.freecodecamp.org/)                                     |
 | [Codecademy](https://codecademy.com)                                              |
 | [JavaScript30](https://javascript30.com)                                          |
-| [Frontend Mentor](https://www.frontendmentor.io)                                  |
 | [Test Automation University](https://testautomationu.applitools.com)              |
 | [Coursera](https://www.coursera.org)                                              |
 | [edX](https://www.edx.org/)                                                       |
@@ -101,7 +100,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [web.dev](https://web.dev/)                                                       |
 | [Scrimba](https://scrimba.com)                                                    |
 | [The Gymnasium](https://thegymnasium.com)                                         |
-| [Amigoscode](https://www.amigoscode.com/)                                         |
 | [CSSBattle](https://cssbattle.dev/)                                               |
 | [Full Stack Open](https://fullstackopen.com/en/)                                  |
 | [Upskill Courses](https://upskillcourses.com/courses)                             |
@@ -124,7 +122,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 |-----------------------------------------------------------|
 | [Codewars](https://www.codewars.com/)                     |
 | [TopCoder](https://topcoder.com)                          |
-| [Dapp World](https://dapp-world.com/problems)             |
 | [CodinGame](https://www.codingame.com/start)              |
 | [HackerRank](https://hackerrank.com)                      |
 | [Project Euler](https://projecteuler.net)                 |
@@ -143,11 +140,9 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [CSS Challenges](https://css-challenges.com)              |
 | [100 Days CSS](https://100dayscss.com)                    |
 | [Codepip](https://codepip.com)                            |
-| [W3Schools Code Game](https://www.w3schools.com/codegame) |
 | [Edabit](https://edabit.com)                              |
 | [JS Challenger](https://www.jschallenger.com)             |
 | [Coding Ninjas](https://www.codingninjas.com)             |
-| [Divize](https://divize.io/challenges)                    |
 
 
 [⬆ back to top](#table-of-contents)
@@ -163,7 +158,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [SimplyHired](https://simplyhired.com)     |
 | [Guru](https://guru.com)                   |
 | [Fiverr](https://www.fiverr.com/)          |
-| [6nomads](https://6nomads.com)             |
 | [Truelancer](https://www.truelancer.com)   |
 | [Gun.io](https://gun.io)                   |
 
@@ -174,10 +168,8 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 
 | Website                                                         |
 |-----------------------------------------------------------------|
-| [WorkRemote](https://workremote.cc/)                            |
 | [Remote Frontend Jobs](https://www.remotefrontendjobs.com/)     |
 | [Job Board Search](https://jobboardsearch.com)                  |
-| [FlexJobs](https://www.flexjobs.com)                            |
 | [Remote.co](https://remote.co/remote-jobs)                      |
 | [JustRemote](https://justremote.co)                             |
 | [We Work Remotely](https://weworkremotely.com)                  |
@@ -191,7 +183,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Smart Remote Jobs](https://www.smartremotejobs.com)            |
 | [Startup Jobs](https://startup.jobs/remote-jobs)                |
 | [Jobs in JS](https://jobsinjs.com)                              |
-| [EchoJobs](https://echojobs.io)                                 |
 | [Remote.io](https://www.remote.io)                              |
 | [Web3 Career](https://web3.career/remote-jobs)                  |
 | [Real Work From Anywhere](https://www.realworkfromanywhere.com) |
@@ -210,7 +201,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Visual Hunt](https://visualhunt.com)                       |
 | [FreePhotos](https://freephotos.cc/)                        |
 | [Picjumbo](https://picjumbo.com)                            |
-| [PxFuel](https://www.pxfuel.com)                            |
 | [Free for Commercial Use](https://freeforcommercialuse.net) |
 
 
@@ -225,7 +215,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Pixabay Videos](https://pixabay.com/videos)     |
 | [Mixkit](https://mixkit.co)                      |
 | [Vidsplay](https://www.vidsplay.com)             |
-| [Freepik Videos](https://www.freepik.com/videos) |
 | [Pexels](https://www.pexels.com)                 |
 | [Coverr](https://coverr.co)                      |
 | [Splitshire](https://www.splitshire.com)         |
@@ -277,7 +266,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [IconScout Unicons](https://iconscout.com/unicons)       |
 | [HolaSVG Icons](https://icons.holasvg.com)               |
 | [Fontello](https://fontello.com)                         |
-| [Fontastic](https://fontastic.me)                        |
 | [Ionicons](https://ionic.io/ionicons)                    |
 | [Bootstrap Icons](https://icons.getbootstrap.com)        |
 | [React Icons](https://react-icons.github.io/react-icons) |
@@ -389,7 +377,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Gradientos](https://www.gradientos.app)            |
 | [EG Gradients](https://www.eggradients.com)         |
 | [CSS Gradient](https://cssgradient.io)              |
-| [0 to 255](https://0to255.com/)                     |
 | [Material UI Colors](https://materialui.co/colors/) |
 | [UI Colors](https://uicolors.app)                   |
 
@@ -428,7 +415,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | Website                                              |
 |------------------------------------------------------|
 | [MDN Web Docs](https://developer.mozilla.org/en-US/) |
-| [W3Schools](https://w3schools.com)                   |
 | [W3Docs](https://w3docs.com)                         |
 | [DevDocs](https://devdocs.io)                        |
 | [PHP.net](https://www.php.net/docs.php)              |
@@ -451,7 +437,6 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Mo.js](https://mojs.github.io/)                               |
 | [AOS](https://michalsnik.github.io/aos/)                       |
 | [Velocity.js](http://velocityjs.org/)                          |
-| [Popmotion](https://popmotion.io/)                             |
 | [Snap.svg](http://snapsvg.io/)                                 |
 | [Animista](https://animista.net/)                              |
 | [Lottie-Player](https://lottiefiles.com/web-player)            |
@@ -572,7 +557,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Knights of the Flexbox Table](https://knightsoftheflexboxtable.com/)                 | Set of challenges where we must use **Flexbox properties** to position and align elements on the screen to complete a medieval-themed game layout.                                    |
 | [Grid garden](https://cssgridgarden.com/)                                             | A Grid Garden is an interactive game that helps users learn and practice the **CSS Grid layout**.                                                                                     |
 | [Grid attack](https://codingfantasy.com/games/css-grid-attack/play)                   | Learn and practice the **CSS Grid layout**                                                                                                                                            |
-| [CSS Diner](https://flukeout.github.io/)                                              | Fun and interactive way to learn how to select elements on a web page using CSS.                                                                                                      |
+| [CSS Diner](https://cssdiner.com/)                                                    | Fun and interactive way to learn how to select elements on a web page using CSS.                                                                                                      |
 | [Guess CSS](https://www.guess-css.app/)                                               | Another Fun and interactive way to learn CSS.                                                                                                                                         |
 | [CSS Speedrun](https://css-speedrun.netlify.app/)                                     | A CSS speedrun is a challenge to see how quickly a developer can complete a task using only CSS (Cascading Style Sheets).                                                             |
 | [Anchoreum](https://anchoreum.com/)                                                   | A game for learning CSS anchor positioning.                                                                                                                                           |
@@ -653,7 +638,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Semantic UI React](https://react.semantic-ui.com/)   | Semantic UI React is the official React integration for Semantic UI .                                                           |
 | [Chakra UI](https://chakra-ui.com/)                   | A simple, modular and accessible component library that gives you the building blocks you need to build your React applications |
 | [NativeBase](https://nativebase.io/)                  | NativeBase is an accessible, utility-first component library that helps you build consistent UI across Android, iOS and Web.    |
-| [Prime React](https://primereact.org/)                | The ultimate collection of design-agnostic, flexible and accessible React UI Components.                                        |
+| [Prime React](https://primereact.dev/)                | The ultimate collection of design-agnostic, flexible and accessible React UI Components.                                        |
 
 [⬆ back to top](#table-of-contents)
 
@@ -693,14 +678,12 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Markdown Preview](https://freecodetools.org/markdown-preview/) | Markdown Editor with instant preview using GitHub CSS.                       |
 | [JavaScript Quiz](https://javascriptquiz.com)                   | JavaScript Quiz - Check your knowledge by having fun.                        |
 | [CookieBubble](https://cookiebubble.netlify.app)                | The easy way to inform users that your website is using cookies.             |
-| [Developer Updates](https://www.developerupdates.com)           | Keeps you updated one everything going on in the software developement world |
 | [Boxy SVG Editor](https://boxy-svg.com/)                        | SVG Editing Tool - Here you can easily edit and save any SVG file            |
 | [Web Searcher](https://websearcher.vercel.app/)                 | Create Open Graph, Twitter and basic meta tags easily                        |
 | [PerfectBugReport.io](https://perfectbugreport.io/)             | A simple checklist of the essential items to include in bug reports.         |
 | [Vue CheatSheet](https://vue-cheatsheet.themeselection.com/)    | an interactive cheatsheet of Vue, Vue Router, and Pinia.                     |
 | [React Cheat Sheet](https://www.cheatgrid.com/web-development/0022-react-frontend-framework-cheat-sheet) | Free React quick-reference covering hooks, components, lifecycle, and more.|
 | [ConvertHub API](https://converthub.com/api)                    | File Conversion API for Developers                                           |
-| [Tech Terms](https://techterms.io/)                             | A beginner-friendly glossary built by the community, for the community       |
 | [DevTool](https://devtool.io)                                   | Curated directory of tools for frontend, backend, DevOps, AI, and more.      |
 
 [⬆ back to top](#table-of-contents)
